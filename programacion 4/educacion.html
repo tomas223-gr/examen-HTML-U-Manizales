@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Educación</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Menú -->
+    <nav>
+        <a href="index.html">Inicio</a> |
+        <a href="educacion.html">Educación</a> |
+        <a href="experiencia.html">Experiencia</a>
+    </nav>
+
+    <!-- Contenido principal -->
+    <section>
+        <h2>Educación</h2>
+        <table border="1" cellpadding="5">
+            <tr>
+                <th>Año</th>
+                <th>Institución</th>
+                <th>Lugar</th>
+                <th>¿Culminó?</th>
+            </tr>
+            <tr>
+                <td>2021</td>
+                <td>Institucion Educativa La sultana</td>
+                <td>Manizales</td>
+                <td>Sí</td>
+            </tr>
+            <tr>
+                <td>2021</td>
+                <td>Tecnico en administracion de Archivos</td>
+                <td>Presencial</td>
+                <td>Sí</td>
+            </tr>
+            <tr>
+                <td>2022</td>
+                <td>Universidad de Manizales X</td>
+                <td>Manizales</td>
+                <td>En curso</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Agregar Estudios</h2>
+        <form>
+            <label>Año:</label>
+            <select>
+                <option>2020</option>
+                <option>2021</option>
+                <option>2022</option>
+                <option>2023</option>
+            </select><br><br>
+
+            <label>Institución:</label>
+            <input type="text" name="institucion" required><br><br>
+
+            <label>Lugar:</label>
+            <textarea name="lugar"></textarea><br><br>
+
+            <label>¿Culminó?</label>
+            <input type="radio" name="culmino" value="Sí"> Sí
+            <input type="radio" name="culmino" value="No"> No<br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Pie -->
+    <footer>
+        <p>Contacto: tomasrg22344@gmail.com | Tel: +57 305 3733781</p>
+    </footer>
+</body>
+</html>
+
